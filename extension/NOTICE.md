@@ -1,0 +1,15 @@
+# 来源与许可证说明
+
+## 项目代码
+
+Assosar 项目代码按 MIT License 提供，完整文本随内测包根目录的 `LICENSE` 分发。保留署名：Copyright (c) 2025 RaincatSky (Assosar 项目)。
+
+## Sendelta Helper 改编部分
+
+- 原作品：Sendelta 助手 - 直达导航与作业排序（只读） / Sendelta Helper。
+- 作者：RaincatSky / Assosar。
+- 本仓库原始参考文件：`sendelta-helper.user.js`，版本 0.1.0（开发仓库历史参考，不是内测运行依赖）。
+- 许可：[Creative Commons Attribution 4.0 International / CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，[完整法律文本](https://creativecommons.org/licenses/by/4.0/legalcode)。
+- 改编涉及：`school-panel.js` 的站内直达导航，`school.mjs` 的作业分组与排序思路，以及工作台内的紧凑任务列表。改动包括迁移到 MV3 扩展、模块化、响应式工作台、账号核验、本地持久化、上传/下载和显式确认提交等；改编作品不代表原作者或学校为本版本背书。
+
+Sendelta / Schoolis 等名称仅用于说明适配目标；本项目不是学校或 Schoolis 官方产品。不对服务端可用性、截止后接收或浏览器扩展商店审核作保证。

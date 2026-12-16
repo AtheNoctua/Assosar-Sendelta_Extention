@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+yarn.lock
+p-lockfile
+
+# Build output
+dist/
+build/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Raw captures (never committed or packaged; may contain credentials/personal data)
+*.har
+evidence/2.0/raw/
+
+# Local research / legacy prototypes / temporary scripts
+SenDelta/
+Sendelta-Helper-v0.2.0/
+h36-test-ext/
+_*.ps1
+_*.txt
+project_summary.txt
+Assosar.code-workspace
+Update*.har
+Sendelta-Helper-Internal-*.zip
+sendelta-helper-v0.2.1.user.js
+LICENSE.txt
+index.html
