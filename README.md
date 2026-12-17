@@ -41,6 +41,8 @@ POST 前先保存防重标记，结果不明不自动重发；只有学校回读
 
 ## 协作开发入口
 
+- **欢迎一起把工作台做得更完整。** 欢迎提交界面改进、文档、测试和只读模块；新贡献请以 [`dev` 分支](https://github.com/RainCatStar-lit/Assosar-Sendelta_Extention/tree/dev) 为基础并将 PR 目标设为 `dev`（`main` 用于发布）。新手可以从 GitHub 的小范围任务开始，提交前请阅读[贡献指南](./CONTRIBUTING.md)。
+- 适合先讨论或认领的方向：修复[未完成界面的无限嵌套](https://github.com/RainCatStar-lit/Assosar-Sendelta_Extention/issues/2)、完善移动端和键盘体验、为日程/成绩/考勤等模块实现只读展示。欢迎先开 Issue 说明方案，避免重复劳动。
 - 校宝已知接口脱敏地图：[docs/api-map.md](./docs/api-map.md)（机器可读：[evidence/2.0/api-map.json](./evidence/2.0/api-map.json)）
 - 模块/路由/字段清单：[docs/2.0-school-modules.md](./docs/2.0-school-modules.md)
 - 2.0 自定义功能与皮肤构思：[docs/2.0-customization.md](./docs/2.0-customization.md)
